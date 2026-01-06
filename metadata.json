@@ -1,0 +1,8 @@
+
+{
+  "name": "天机算 - AI 命理演算 Agent",
+  "description": "基于 AI 的中式传统命理演算系统，支持八字推演与实时语音连线。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
